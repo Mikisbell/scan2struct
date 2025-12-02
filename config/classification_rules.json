@@ -1,0 +1,43 @@
+{
+    "wall": {
+        "orientation": "vertical",
+        "max_thickness": 0.60,
+        "min_length": 2.0,
+        "min_height": 2.0,
+        "description": "Elemento vertical delgado y extenso (muros típicos peruanos: 0.15-0.40m)"
+    },
+    "column": {
+        "orientation": "vertical",
+        "max_section_dim": 1.0,
+        "min_height": 2.0,
+        "aspect_ratio_range": [
+            0.5,
+            2.5
+        ],
+        "description": "Elemento vertical compacto (columnas típicas: 0.30x0.30 a 0.60x0.60)"
+    },
+    "beam": {
+        "orientation": "horizontal",
+        "min_elevation": 1.8,
+        "max_height": 0.80,
+        "min_length": 1.5,
+        "description": "Elemento horizontal elevado (vigas típicas: 0.30x0.60)"
+    },
+    "slab": {
+        "orientation": "horizontal",
+        "max_thickness": 0.40,
+        "min_area": 4.0,
+        "description": "Elemento horizontal delgado (losas típicas: 0.15-0.25m)"
+    },
+    "footing": {
+        "orientation": "horizontal",
+        "max_elevation": 0.5,
+        "min_thickness": 0.30,
+        "description": "Elemento horizontal bajo, cimentación (zapatas típicas: 0.40-0.80m)"
+    },
+    "notes": {
+        "units": "metros (m)",
+        "customization": "Puedes ajustar estos valores según tu proyecto",
+        "aspect_ratio": "Relación ancho/largo para columnas (0.5 = rectangular, 1.0 = cuadrada, 2.5 = muy rectangular)"
+    }
+}

@@ -1,0 +1,131 @@
+{
+    "concrete": {
+        "fc_175": {
+            "name": "Concreto f'c=175 kg/cm²",
+            "fc": 175,
+            "E": 200000,
+            "poisson": 0.2,
+            "density": 2400,
+            "gamma": 2.4,
+            "uso": "Elementos no estructurales, cimentaciones simples"
+        },
+        "fc_210": {
+            "name": "Concreto f'c=210 kg/cm²",
+            "fc": 210,
+            "E": 217370,
+            "poisson": 0.2,
+            "density": 2400,
+            "gamma": 2.4,
+            "uso": "Vigas, columnas, muros estructurales típicos"
+        },
+        "fc_280": {
+            "name": "Concreto f'c=280 kg/cm²",
+            "fc": 280,
+            "E": 250998,
+            "poisson": 0.2,
+            "density": 2400,
+            "gamma": 2.4,
+            "uso": "Elementos de alta resistencia, edificios altos"
+        },
+        "fc_350": {
+            "name": "Concreto f'c=350 kg/cm²",
+            "fc": 350,
+            "E": 280712,
+            "poisson": 0.2,
+            "density": 2400,
+            "gamma": 2.4,
+            "uso": "Concreto de alta resistencia, elementos especiales"
+        }
+    },
+    "steel": {
+        "fy_4200": {
+            "name": "Acero corrugado fy=4200 kg/cm²",
+            "fy": 4200,
+            "E": 2000000,
+            "poisson": 0.3,
+            "density": 7850,
+            "gamma": 7.85,
+            "uso": "Refuerzo de concreto armado (Grado 60)"
+        },
+        "a36": {
+            "name": "Acero estructural A36",
+            "fy": 2530,
+            "fu": 4080,
+            "E": 2000000,
+            "poisson": 0.3,
+            "density": 7850,
+            "gamma": 7.85,
+            "uso": "Perfiles estructurales, placas"
+        },
+        "a572_gr50": {
+            "name": "Acero estructural A572 Gr.50",
+            "fy": 3515,
+            "fu": 4500,
+            "E": 2000000,
+            "poisson": 0.3,
+            "density": 7850,
+            "gamma": 7.85,
+            "uso": "Perfiles estructurales de alta resistencia"
+        }
+    },
+    "masonry": {
+        "ladrillo_artesanal": {
+            "name": "Albañilería de ladrillo artesanal",
+            "fm": 35,
+            "vm": 5.1,
+            "E": 17500,
+            "poisson": 0.25,
+            "density": 1800,
+            "gamma": 1.8,
+            "uso": "Muros de albañilería confinada (construcciones antiguas)"
+        },
+        "ladrillo_industrial": {
+            "name": "Albañilería de ladrillo industrial",
+            "fm": 65,
+            "vm": 8.3,
+            "E": 32500,
+            "poisson": 0.25,
+            "density": 1900,
+            "gamma": 1.9,
+            "uso": "Muros de albañilería confinada moderna"
+        },
+        "adobe": {
+            "name": "Adobe",
+            "fm": 12,
+            "vm": 2.5,
+            "E": 6000,
+            "poisson": 0.3,
+            "density": 1600,
+            "gamma": 1.6,
+            "uso": "Construcciones patrimoniales históricas"
+        }
+    },
+    "wood": {
+        "pino": {
+            "name": "Madera Pino",
+            "fc": 110,
+            "ft": 74,
+            "E": 90000,
+            "poisson": 0.3,
+            "density": 500,
+            "gamma": 0.5,
+            "uso": "Elementos de techo, encofrados"
+        },
+        "eucalipto": {
+            "name": "Madera Eucalipto",
+            "fc": 135,
+            "ft": 91,
+            "E": 130000,
+            "poisson": 0.3,
+            "density": 800,
+            "gamma": 0.8,
+            "uso": "Estructuras de madera, techos de construcciones antiguas"
+        }
+    },
+    "notes": {
+        "unidades": "kg, cm, kg/cm²",
+        "normas": "E.060 (Concreto Armado), E.090 (Estructuras Metálicas), E.070 (Albañilería)",
+        "E_concreto": "E = 15000 * sqrt(f'c) en kg/cm²",
+        "gamma": "Peso específico en ton/m³"
+    }
+}

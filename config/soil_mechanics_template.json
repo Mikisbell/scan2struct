@@ -1,0 +1,85 @@
+{
+    "proyecto": {
+        "nombre": "",
+        "ubicacion": "",
+        "fecha_estudio": "",
+        "empresa_consultora": ""
+    },
+    "capacidad_portante": {
+        "valor": 0.0,
+        "unidad": "kg/cm²",
+        "profundidad_cimentacion": 0.0,
+        "profundidad_unidad": "m",
+        "comentarios": "Capacidad portante admisible del suelo según estudio geotécnico"
+    },
+    "tipo_suelo_sismico": {
+        "perfil": "",
+        "opciones": [
+            "S0 - Roca dura",
+            "S1 - Roca/Suelos rígidos",
+            "S2 - Suelos intermedios",
+            "S3 - Suelos blandos",
+            "S4 - Condiciones excepcionales"
+        ],
+        "descripcion": "",
+        "comentarios": "Según clasificación E.030 para análisis sísmico"
+    },
+    "nivel_freatico": {
+        "profundidad": 0.0,
+        "unidad": "m",
+        "comentarios": "Profundidad del nivel freático desde superficie. Usar valor negativo si está bajo superficie"
+    },
+    "asentamientos": {
+        "asentamiento_admisible": 0.0,
+        "asentamiento_diferencial": 0.0,
+        "unidad": "cm",
+        "comentarios": "Asentamientos admisibles totales y diferenciales"
+    },
+    "parametros_geotecnicos": {
+        "angulo_friccion": 0.0,
+        "cohesion": 0.0,
+        "peso_especifico": 0.0,
+        "coeficiente_balasto": 0.0,
+        "comentarios": "Parámetros para diseño de cimentaciones: φ (grados), c (kg/cm²), γ (ton/m³), k (kg/cm³)"
+    },
+    "ensayos_laboratorio": {
+        "clasificacion_sucs": "",
+        "clasificacion_aashto": "",
+        "contenido_humedad": 0.0,
+        "limite_liquido": 0.0,
+        "limite_plastico": 0.0,
+        "indice_plasticidad": 0.0,
+        "comentarios": "Resultados de ensayos de clasificación y plasticidad"
+    },
+    "ensayos_campo": {
+        "spt_promedio": 0,
+        "numero_golpes_rango": "",
+        "densidad_relativa": "",
+        "comentarios": "SPT (Standard Penetration Test) y otros ensayos in-situ"
+    },
+    "recomendaciones_cimentacion": {
+        "tipo_cimentacion": "",
+        "opciones": [
+            "Zapatas aisladas",
+            "Zapatas combinadas",
+            "Zapatas corridas",
+            "Losa de cimentación",
+            "Pilotes"
+        ],
+        "profundidad_minima": 0.0,
+        "observaciones": ""
+    },
+    "observaciones_especiales": {
+        "agresividad_suelo": "",
+        "presencia_sulfatos": false,
+        "sales_solubles": false,
+        "contenido_materia_organica": false,
+        "recomendaciones_esp eciales": ""
+    },
+    "_metadata": {
+        "version": "1.0",
+        "fecha_creacion": "",
+        "autor": "",
+        "nota": "Llenar este archivo con datos del estudio de mecánica de suelos. Todos los valores numéricos en 0.0 deben ser reemplazados con datos reales."
+    }
+}

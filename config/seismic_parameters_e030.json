@@ -1,0 +1,63 @@
+{
+  "zona_sismica": 3,
+  "Z": 0.45,
+  "descripcion_zona": "Zona 3 - Sismicidad alta (Lima, gran parte de la costa)",
+  
+  "categoria_edificacion": "A",
+  "U": 1.5,
+  "descripcion_uso": "Edificaciones esenciales: hospitales, estaciones de bomberos, monumentos",
+  
+  "tipo_suelo": "S2",
+  "S": 1.05,
+  "Tp": 0.6,
+  "TL": 2.0,
+  "descripcion_suelo": "Suelos intermedios",
+  
+  "sistema_estructural": "muros_concreto_armado",
+  "R": 3.0,
+  "descripcion_sistema": "Muros de concreto armado (sistema poco frecuente)",
+  
+  "irregularidad_planta": 1.0,
+  "irregularidad_altura": 1.0,
+  
+  "espectro": {
+    "tipo": "E.030",
+    "año_norma": 2018,
+    "expresion": "Sa = (Z*U*C*S*g) / R",
+    "C_min": 2.5,
+    "comentarios": "Espectro de pseudo-aceleraciones para análisis dinámico"
+  },
+  
+  "combinaciones_carga": {
+    "tipo": "LRFD",
+    "combinaciones": [
+      "1.4D + 1.0L",
+      "1.25D + 1.25L + Sx",
+      "1.25D + 1.25L + Sy",
+      "1.25D + 1.25L - Sx",
+      "1.25D + 1.25L - Sy",
+      "0.9D + Sx",
+      "0.9D + Sy",
+      "0.9D - Sx",
+      "0.9D - Sy"
+    ]
+  },
+  
+  "limites_deriva": {
+    "concreto_armado": 0.007,
+    "edificaciones_esenciales": 0.005,
+    "comentario": "Deriva de entrepiso para edificaciones de concreto armado"
+  },
+  
+  "analisis_modal": {
+    "numero_modos": 12,
+    "masa_participante_minima": 0.90,
+    "comentario": "Considerar mínimo 90% de masa participante en cada dirección"
+  },
+  
+  "factores_escala": {
+    "direccion_x": 1.0,
+    "direccion_y": 1.0,
+    "comentario": "Factores de escala para ajustar espectro a cortante mínima"
+  }
+}

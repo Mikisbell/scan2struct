@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+basilica-env/
+
+# Data files (large point clouds)
+*.rcs
+*.rcp
+*.pts
+*.xyz
+*.las
+*.laz
+*.e57
+
+# Revit
+*.rvt.lock
+*.rvt.bak
+*.0001.rvt
+
+# Dynamo
+*.dyn.bak
+
+# ML Models (if large)
+*.pkl
+*.h5
+*.joblib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+data/output/*
+!data/output/.gitkeep
